@@ -572,7 +572,7 @@ Product ID: p31
 Name: NIKE Tiempo Legend 9 Elite
 Brand: NIKE
 Category: adult-studs
-Tag: 
+Tag: ⭕SOLD
 Color: White  & Red
 Size US: 8
 Size UK: 7
@@ -583,7 +583,7 @@ Price (PKR): 3500
 Original Price (PKR): 5600
 Image: assets/products/p31 (1).jpg, assets/products/p31 (2).jpg, assets/products/p31 (3).jpg, assets/products/p31 (4).jpg, assets/products/p31 (5).jpg, assets/products/p31 (6).jpg, assets/products/p31 (7).jpg, assets/products/p31 (8).jpg
 Video: 
-Description: A genuine pre-owned NIKE Tiempo Legend 9 Elite in White  & Red.
+Description: ⭕SOLD
 ----------------------------------------
 Product ID: p32
 Name: ADIDAS Predator Edge
@@ -1337,7 +1337,7 @@ Product ID: p77
 Name: NIKE Phantom VSN 2
 Brand: NIKE
 Category: adult-grippers
-Tag: 
+Tag: ⭕SOLD
 Color: White & Black
 Size US: 7.5
 Size UK: 6.5
@@ -1348,7 +1348,7 @@ Price (PKR): 5400
 Original Price (PKR): 7000
 Image: assets/products/p77 (1).jpg, assets/products/p77 (2).jpg, assets/products/p77 (3).jpg, assets/products/p77 (4).jpg, assets/products/p77 (5).jpg, assets/products/p77 (6).jpg, assets/products/p77 (7).jpg, assets/products/p77 (8).jpg
 Video: 
-Description: A genuine pre-owned NIKE Phantom VSN 2 in White & Black.
+Description: ⭕SOLD
 ----------------------------------------
 Product ID: p78
 Name: ADIDAS F50
@@ -1371,7 +1371,7 @@ Product ID: p79
 Name: ADIDAS F50
 Brand: ADIDAS
 Category: adult-studs
-Tag: 
+Tag: ⭕SOLD
 Color: Black, Iron Metallic & Lucid Red
 Size US: 8.5
 Size UK: 8
@@ -1382,7 +1382,7 @@ Price (PKR): 8000
 Original Price (PKR): 12000
 Image: assets/products/p79 (1).jpg, assets/products/p79 (2).jpg, assets/products/p79 (3).jpg, assets/products/p79 (4).jpg, assets/products/p79 (5).jpg, assets/products/p79 (6).jpg, assets/products/p79 (7).jpg, assets/products/p79 (8).jpg
 Video: 
-Description: A genuine pre-owned ADIDAS F50 in Black, Iron Metallic & Lucid Red.
+Description: ⭕SOLD
 ----------------------------------------
 Product ID: p80
 Name: NIKE Mercurial Vortex II
@@ -1745,7 +1745,7 @@ Product ID: p101
 Name: ADIDAS Nemeziz 19.4
 Brand: ADIDAS
 Category: adult-grippers
-Tag: 
+Tag: ⭕SOLD
 Color: Red & Silver
 Size US: 8
 Size UK: 7.5
@@ -1756,7 +1756,7 @@ Price (PKR): 6000
 Original Price (PKR): 8000
 Image: assets/products/p101 (1).jpg, assets/products/p101 (2).jpg, assets/products/p101 (3).jpg, assets/products/p101 (4).jpg, assets/products/p101 (5).jpg, assets/products/p101 (6).jpg, assets/products/p101 (7).jpg, assets/products/p101 (8).jpg
 Video: 
-Description: A genuine pre-owned ADIDAS Nemeziz 19.4 in Red & Silver.
+Description: ⭕SOLD
 ----------------------------------------
 Product ID: p102
 Name: ADIDAS Goletto VIII
